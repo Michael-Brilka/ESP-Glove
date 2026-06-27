@@ -1,0 +1,31 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+ANT1,1,ANT2012LL13R2400A,,,,ANT2012LL13R2400A,https://www.yageogroup.com/content/datasheet/asset/file/DATASHEET_PULSE_ANTENNA_TYPE13_ANT2012LL13R2400A
+C1,1,"4,7 uF",,,,Capacitor_SMD:C_0402_1005Metric,~
+C2,1,10 uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C3,1,220 nF,,,,Capacitor_SMD:C_0402_1005Metric,~
+"C4,C5,C7,C9,C12,C15,C16,C18",8,100 nF,,,,Capacitor_SMD:C_0402_1005Metric,~
+"C6,C13,C17",3,1 uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C8,1,"2,2 uF",,,,Capacitor_SMD:C_0402_1005Metric,~
+C10,1,5,,,,Capacitor_SMD:C_0402_1005Metric,~
+C11,1,20,,,,Capacitor_SMD:C_0402_1005Metric,~
+C14,1,10uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C19,1,1uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C20,1,1uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+IC1,1,BMM350,,,,BGA9C40P3X3_128X128X54,https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmm350-ds001.pdf
+IC2,1,TCA9406YZPR,,,,BGA8C50P2X4_89X189X50,http://www.ti.com/lit/ds/symlink/tca9406.pdf
+IC3,1,TPS62840YBGR,,,,BGA6C40P2X3_97X147X50,https://www.ti.com/lit/gpn/TPS62840
+L1,1,2.2uH,,,,Inductor_SMD:L_0603_1608Metric,~
+L2,1,24 nH,,,,Inductor_SMD:L_0402_1005Metric,~
+L3,1,L2.0 nH,,,,Inductor_SMD:L_0402_1005Metric,~
+"R1,R2,R3,R4",4,"4,7 k",,,,Resistor_SMD:R_0402_1005Metric,~
+"R5,R7",2,61,,,,Resistor_SMD:R_0402_1005Metric,~
+R6,1,247,,,,Resistor_SMD:R_0402_1005Metric,~
+R8,1,10 k,,,,Resistor_SMD:R_0402_1005Metric,~
+"R9,R10",2,22,,,,Resistor_SMD:R_0402_1005Metric,~
+R11,1,10k,,,,Resistor_SMD:R_0402_1005Metric,~
+"TP1,TP2",2,TestPoint,,,,TestpointsLong:TestPoint_Pad_1.5x5.0mm,~
+"TP3,TP4,TP5,TP6,TP7,TP8,TP10",7,TestPoint,,,,TestPoint:TestPoint_Pad_D1.0mm,~
+TP9,1,TestPoint,,,,TestPoint:TestPoint_Pad_1.0x1.0mm,~
+U1,1,ESP32-C3,,,,Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm,https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf
+U2,1,BHI360,,,,BHI360,https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bhi360-ds000.pdf
+Y1,1,XRCGB40M000F1S1DR0,,,,XRCGB,https://www.murata.com/products/productdata/8806206865438/SPEC-XRCGB40M000F1S1DR0.pdf

@@ -1,0 +1,47 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+ANT1,1,ANT2012LL13R2400A,,,,ANT2012LL13R2400A,https://www.yageogroup.com/content/datasheet/asset/file/DATASHEET_PULSE_ANTENNA_TYPE13_ANT2012LL13R2400A
+C1,1,"4,7 uF",,,,Capacitor_SMD:C_0402_1005Metric,~
+C2,1,10 uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C3,1,220 nF,,,,Capacitor_SMD:C_0402_1005Metric,~
+"C4,C5,C7,C9,C12,C15,C16,C18,C24,C26,C29,C30",12,100 nF,,,,Capacitor_SMD:C_0402_1005Metric,~
+"C6,C13,C17",3,1 uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C8,1,"2,2 uF",,,,Capacitor_SMD:C_0402_1005Metric,~
+C10,1,5,,,,Capacitor_SMD:C_0402_1005Metric,~
+C11,1,20,,,,Capacitor_SMD:C_0402_1005Metric,~
+"C14,C21,C22,C27,C28",5,10uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C19,1,1uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+C20,1,1uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+"C23,C25",2,22 uF,,,,Capacitor_SMD:C_0402_1005Metric,~
+"D1,D2,D3,D4,D5",5,LED,,,,LED_SMD:LED_0603_1608Metric,~
+IC1,1,BMM350,,,,BGA9C40P3X3_128X128X54,https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmm350-ds001.pdf
+IC2,1,TCA9406YZPR,,,,BGA8C50P2X4_89X189X50,http://www.ti.com/lit/ds/symlink/tca9406.pdf
+IC3,1,TPS62840YBGR,,,,BGA6C40P2X3_97X147X50,https://www.ti.com/lit/gpn/TPS62840
+IC4,1,BQ24092DGQR,,,,SOP50P490X110-11N,http://www.ti.com/lit/gpn/BQ24092
+IC5,1,TPS63021DSJT,,,,TPS63020QDSJTQ1,https://www.ti.com/lit/ds/symlink/tps63021.pdf?ts=1678815878853&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTPS63021%252Fpart-details%252FTPS63021DSJT
+IC6,1,BME688,,,,BME688,https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme688-ds000.pdf
+J1,1,460DE08C3,,,,460DE08C3_MTC,460DE08C3
+J2,1,10164359-00011LF,,,,1016435900011LF,https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/10164359.pdf
+"J3,J4,J5,J6,J7,J8",6,22-05-7025,,,,SHDRRA2W70P0X250_1X2_740X790X515P,
+L1,1,2.2uH,,,,Inductor_SMD:L_0603_1608Metric,~
+L2,1,24 nH,,,,Inductor_SMD:L_0402_1005Metric,~
+L3,1,L2.0 nH,,,,Inductor_SMD:L_0402_1005Metric,~
+L4,1,1 uH,,,,Inductor_SMD:L_0402_1005Metric,~
+"R1,R2,R3,R4",4,"4,7 k",,,,Resistor_SMD:R_0402_1005Metric,~
+"R5,R7",2,61,,,,Resistor_SMD:R_0402_1005Metric,~
+R6,1,247,,,,Resistor_SMD:R_0402_1005Metric,~
+R8,1,10 k,,,,Resistor_SMD:R_0402_1005Metric,~
+"R9,R10",2,22,,,,Resistor_SMD:R_0402_1005Metric,~
+"R11,R17",2,10k,,,,Resistor_SMD:R_0402_1005Metric,~
+R12,1,10k,,,,Resistor_SMD:R_0603_1608Metric,~
+"R13,R14",2,"5,1K",,,,Resistor_SMD:R_0402_1005Metric,~
+R15,1,1k,,,,Resistor_SMD:R_0402_1005Metric,~
+R16,1,12k,,,,Resistor_SMD:R_0402_1005Metric,~
+"R18,R19,R20,R21,R22",5,LED,,,,Resistor_SMD:R_0402_1005Metric,~
+SW1,1,EG1218,,,,SW_1218_EWI,EG1218
+TP1,1,TestPoint,,,,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,~
+TP2,1,TestPoint,,,,Connector_Pin:Pin_D1.0mm_L10.0mm_LooseFit,~
+"TP3,TP4,TP5,TP6,TP7,TP8,TP10",7,TestPoint,,,,TestPoint:TestPoint_Pad_D1.0mm,~
+TP9,1,TestPoint,,,,TestPoint:TestPoint_Pad_1.0x1.0mm,~
+U1,1,ESP32-C3,,,,Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm,https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf
+U2,1,BHI360,,,,BHI360,https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bhi360-ds000.pdf
+Y1,1,XRCGB40M000F1S1DR0,,,,XRCGB,https://www.murata.com/products/productdata/8806206865438/SPEC-XRCGB40M000F1S1DR0.pdf
